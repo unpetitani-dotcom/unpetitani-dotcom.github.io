@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE EGG CLUB - CLUB</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="wrap">
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <!-- Logo -->
+        <h1 class="logo"><a href="index.html">THE EGG CLUB<span class="reg">&reg;</span></a></h1>
+
+        <!-- Hamburger menu (checkbox toggle) -->
+        <input type="checkbox" id="navToggle">
+        <label for="navToggle" class="hamburger">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </label>
+        <!-- Dim overlay: click to close the menu -->
+        <label for="navToggle" class="dim"></label>
+
+        <!-- Menu panel -->
+        <nav class="side-nav">
+            <p class="nav-title">WHERE TO, MEMBER?</p>
+            <ul>
+                <li>
+                    <a href="index.html"><strong>CLUB</strong><span>우리 클럽을 소개합니다</span></a>
+                    <em class="badge">NOW HERE!</em>
+                </li>
+                <li><a href="menu.html"><strong>MENU</strong><span>계란 요리 &amp; 레시피</span></a></li>
+                <li><a href="eggeo.html"><strong>EGGEO</strong><span>계란 맛집 탐방</span></a></li>
+            </ul>
+            <div class="check-band"></div>
+        </nav>
+    </header>
+
+            <!-- ===== MAIN ===== -->
+    <main>
+
+        <!-- Banner -->
+        <section class="banner banner-club">
+            <div class="banner-inner">
+                <img class="banner-sign" src="img/img_sign.png" alt="THE EGG CLUB sign">
+                <div class="banner-title">
+                    <h2><img src="img/title_club.png" alt="CLUB"></h2>
+                    <span class="title-bar"></span>
+                    <p class="banner-sub">A CLUB FOR PEOPLE<br>WHO LOVE EGGS.</p>
+                </div>
+                <img class="banner-cha" src="img/cha_club.png" alt="Chef egg character">
+            </div>
+        </section>
+                <!-- About -->
+        <section class="section about">
+            <div class="about-text">
+                <h2 class="sec-title">ABOUT<br>THE CLUB<span class="spark">✦</span></h2>
+                <span class="sec-bar"></span>
+                <p class="about-catch">A VERY SERIOUS CLUB ABOUT EGGS.</p>
+                <p class="about-desc">시작은 동네 부엌 하나, 계란 한 판, 그리고 이웃 세 명이었습니다. "계란 좋아하는 사람, 우리 집으로 오세요"라는 쪽지 한 장이 140년 넘게 이어지는 클럽이 될 줄은 아무도 몰랐습니다. 창립자 본인도요.</p>
+                <ul class="about-goal">
+                    <li>✓ 세상의 모든 계란이 제 몫의 사랑을 받게 하는 것</li>
+                    <li>✓ "계란 하나 더 먹어도 될까?"에 언제나 "물론이죠"라고 답하는 것</li>
+                    <li>✓ 반숙파와 완숙파의 평화로운 공존</li>
+                </ul>
+            </div>
+            <div class="about-pic">
+                <img class="about-bg" src="img/bg_about.png" alt="">
+                <img class="cha cha1" src="img/cha_about1.png" alt="Chef egg">
+                <img class="cha cha2" src="img/cha_about2.png" alt="Cracked egg">
+                <img class="cha cha3" src="img/cha_about3.png" alt="Cloud egg with a cap">
+                <img class="cha cha4" src="img/cha_about4.png" alt="Egg in an egg cup">
+            </div>
+        </section>
+                <!-- History -->
+        <section class="section history" id="history">
+            <div class="history-box">
+
+                <!-- Founder -->
+                <div class="history-founder">
+                    <h2 class="history-tag">OUR<br>HISTORY</h2>
+                    <a href="#founder" class="founder-link">
+                        <img src="img/img_founder.png" alt="Portrait of Sir Albert Yolkington">
+                    </a>
+                    <p class="founder-name"><span class="founder-tag">FOUNDER</span>Sir Albert Yolkington</p>
+                </div>
+
+                <!-- Story -->
+                <div class="history-story">
+                    <h3>IT ALL STARTED WITH AN EGG.</h3>
+                    <span class="story-bar"></span>
+                    <p>1885년, 계란을 유난히 사랑한 한 신사가 이웃들을 아침 식탁에 초대했습니다. 그 작은 아침 모임이 바로 THE EGG CLUB의 시작이었습니다.</p>
+                    <p class="click-hint">초상화를 클릭하면 숨은 이야기가 나와요!</p>
+                </div>
+
+                <!-- Timeline -->
+                <ol class="timeline">
+                    <li><span class="year">1885</span>욜킹턴 경의 부엌에서 첫 모임</li>
+                    <li><span class="year">1892</span>THE EGG CLUB 공식 설립</li>
+                    <li><span class="year">1925</span>제1회 EGG FEST 개최</li>
+                    <li><span class="year">2015</span>회원 1,000명 돌파 (130년 만에 드디어!)</li>
+                    <li><span class="year year-now">2026</span>새로운 멤버 모집 시작!</li>
+                </ol>
+
+            </div>
+        </section>
+
+        <!-- Founder popup -->
+        <div id="founder" class="modal">
+            <div class="modal-content">
+                <a href="#history" class="close-btn">&times;</a>
+                <h3>Sir Albert Yolkington <span>(1851–1932)</span></h3>
+                <p class="modal-info">자칭 '계란 연구가' · 좌우명 "Life is better sunny side up." · 최애 요리: 정확히 7분 삶은 반숙</p>
+                <p>1885년 어느 아침, 욜킹턴 경은 식탁 위에 남은 마지막 계란 하나를 두고 이웃 세 명과 진지한 논쟁에 빠졌습니다. 누가 먹을지 끝내 정하지 못한 넷은 계란을 스크램블로 만들어 사이좋게 나눠 먹었습니다. 그날 밤 그는 일기에 적었습니다. "계란은 다투는 것이 아니라 나누는 것이다." 다음 날 그는 동네 게시판에 쪽지 한 장을 붙였습니다. "계란 좋아하는 사람, 우리 집으로 오세요."</p>
+            </div>
+        </div>
+                <!-- Rules -->
+        <section class="section rules">
+            <div class="sec-head">
+                <h2 class="sec-title">CLUB<br>RULES<span class="spark">✦</span></h2>
+                <span class="sec-bar"></span>
+                <p class="sec-desc">우리의 규칙은<br>아주 simple해요!</p>
+            </div>
+            <ul class="rule-list">
+                <li class="rule-card">
+                    <span class="rule-num">01</span>
+                    <img src="img/icon_rule1.png" alt="">
+                    <h3>NEVER SKIP<br>AN EGG DAY.</h3>
+                    <p>하루에 한 번은 계란을 생각할 것!</p>
+                </li>
+                <li class="rule-card">
+                    <span class="rule-num">02</span>
+                    <img src="img/icon_rule2.png" alt="">
+                    <h3>RESPECT<br>EVERY EGG.</h3>
+                    <p>모든 계란 요리에는 각자의 매력이 있다!</p>
+                </li>
+                <li class="rule-card">
+                    <span class="rule-num">03</span>
+                    <img src="img/icon_rule3.png" alt="">
+                    <h3>NO EGG<br>LEFT BEHIND.</h3>
+                    <p>계란을 함부로 남기지 말 것!</p>
+                </li>
+                <li class="rule-card">
+                    <span class="rule-num">04</span>
+                    <img src="img/icon_rule4.png" alt="">
+                    <h3>STAY<br>SUNNY.</h3>
+                    <p>언제나 노른자처럼 밝은 마음을 유지할 것!</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Membership -->
+        <section class="section membership">
+            <div class="member-box">
+
+                <!-- Text -->
+                <div class="member-text">
+                    <h2 class="sec-title">MEMBERSHIP</h2>
+                    <span class="sec-bar"></span>
+                    <p class="member-catch">YOU'RE ALREADY ONE OF US!</p>
+                    <ul class="member-list">
+                        <li>✓ 계란을 좋아하는 사람</li>
+                        <li>✓ 계란 요리에 관심 있는 사람</li>
+                        <li>✓ 다른 사람의 계란 취향을 존중하는 사람</li>
+                    </ul>
+                </div>
+
+                <!-- Member card -->
+                <div class="member-card">
+                    <span class="shine"></span>
+                    <span class="shine-dot"></span>
+                    <div class="card-photo">
+                        <img src="img/cha_about1.png" alt="Chef egg member">
+                    </div>
+                    <p class="card-title">THE EGG CLUB<span class="reg">&reg;</span><br>MEMBER</p>
+                    <div class="card-check"></div>
+                    <div class="card-barcode">
+                        <div class="barcode">
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <p class="barcode-num">2026 0001 1885</p>
+                    </div>
+                </div>
+
+                <!-- Benefits -->
+                <div class="member-benefit">
+                    <p class="benefit-title">MEMBER BENEFITS</p>
+                    <ul class="benefit-list">
+                        <li><img src="img/icon_ben1.png" alt=""><span>클럽 이벤트<br>우선 참여</span></li>
+                        <li><img src="img/icon_ben2.png" alt=""><span>계란 레시피<br>&amp; 소식</span></li>
+                        <li><img src="img/icon_ben3.png" alt=""><span>한정 굿즈</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Activities -->
+        <section class="section activities">
+            <div class="sec-head">
+                <h2 class="sec-title">CLUB<br>ACTIVITIES<span class="spark">✦</span></h2>
+                <span class="sec-bar"></span>
+                <p class="sec-desc">클럽에서 즐길 수 있는<br>특별한 활동들이에요!</p>
+            </div>
+            <ul class="act-list">
+                <li class="act-card">
+                    <img src="img/icon_act1.png" alt="">
+                    <div class="act-text">
+                        <h3>EGG FEST</h3>
+                        <p>1925년부터 이어진 계란 연례 축제!</p>
+                    </div>
+                </li>
+                <li class="act-card">
+                    <img src="img/icon_act2.png" alt="">
+                    <div class="act-text">
+                        <h3>EGG TASTING</h3>
+                        <p>다양한 계란 요리를 맛보는 모임!</p>
+                    </div>
+                </li>
+                <li class="act-card">
+                    <img src="img/icon_act3.png" alt="">
+                    <div class="act-text">
+                        <h3>EGG DAY</h3>
+                        <p>매년 10월 둘째 주 금요일, 세계 달걀의 날을 기념해요!</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="check-band"></div>
+        <div class="footer-inner">
+            <p class="logo">THE EGG CLUB<span class="reg">&reg;</span></p>
+            <p class="slogan">A CLUB FOR PEOPLE WHO LOVE EGGS.</p>
+            <!-- Social links -->
+            <ul class="sns">
+                <li><a href="#"><img src="img/sns_youtube.png" alt="YouTube"></a></li>
+                <li><a href="#"><img src="img/sns_instagram.png" alt="Instagram"></a></li>
+                <li><a href="#"><img src="img/sns_twitter.png" alt="Twitter"></a></li>
+                <li><a href="#"><img src="img/sns_facebook.png" alt="Facebook"></a></li>
+            </ul>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
+

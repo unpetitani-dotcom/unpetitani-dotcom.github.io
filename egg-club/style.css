@@ -1,0 +1,1056 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+body {
+    background: #F3E9D2;
+    color: #1A1A1A;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* ===== Common: logo ===== */
+.logo {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+/* Registered mark: raised above the text */
+.reg {
+    position: relative;
+    top: -12px;
+    font-size: 13px;
+}
+
+/* ===== Common: checker band ===== */
+.check-band {
+    height: 28px;
+    background: url('img/bg_check.png') repeat-x; /* repeat horizontally */
+}
+
+/* ===== HEADER ===== */
+header {
+    position: sticky; /* stays on top while scrolling */
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+    padding: 0 40px;
+    background: #F3E9D2;
+    border-bottom: 3px solid #1A1A1A;
+}
+
+/* ===== Hamburger button ===== */
+#navToggle {
+    display: none; /* hide the checkbox */
+}
+.hamburger {
+    position: relative;
+    z-index: 12;
+    width: 56px;
+    height: 56px;
+    background: #F7C948;
+    border: 3px solid #1A1A1A;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.hamburger .line {
+    position: absolute;
+    left: 12px;
+    width: 26px;
+    height: 4px;
+    background: #1A1A1A;
+    border-radius: 2px;
+    transition: all .3s ease;
+}
+.line1 { top: 13px; }
+.line2 { top: 23px; }
+.line3 { top: 33px; }
+
+/* Checked (open): 3 lines turn into X */
+#navToggle:checked ~ .hamburger .line1 {
+    top: 23px;
+    transform: rotate(45deg);
+}
+#navToggle:checked ~ .hamburger .line2 {
+    opacity: 0;
+}
+#navToggle:checked ~ .hamburger .line3 {
+    top: 23px;
+    transform: rotate(-45deg);
+}
+
+/* ===== Dim overlay ===== */
+.dim {
+    display: none;
+    position: fixed;
+    top: 85px;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(26, 26, 26, .25);
+}
+#navToggle:checked ~ .dim {
+    display: block;
+}
+
+/* ===== Menu panel ===== */
+.side-nav {
+    display: none;
+    position: absolute;
+    top: 97px;
+    right: 40px;
+    z-index: 11;
+    width: 330px;
+    background: #ffe27a;
+    border: 3px solid #1A1A1A;
+    border-radius: 28px 22px 30px 24px; /* uneven corners for a hand-drawn look */
+    overflow: hidden;
+}
+#navToggle:checked ~ .side-nav {
+    display: block;
+}
+.nav-title {
+    padding: 20px 24px 10px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 16px;
+}
+.side-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 20px 18px;
+}
+.side-nav li {
+    position: relative; /* base for the badge */
+}
+.side-nav li a {
+    display: block;
+    padding: 10px 18px;
+    background: #FFFDF7;
+    border: 3px solid #1A1A1A;
+    border-radius: 18px;
+    transition: transform .25s ease;
+}
+.side-nav li a:hover {
+    transform: rotate(-2deg) scale(1.03);
+}
+.side-nav strong {
+    display: block;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+}
+.side-nav span {
+    font-size: 13px;
+}
+/* Current page badge */
+.badge {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    padding: 1px 10px;
+    background: #D8383A;
+    color: #fff;
+    border: 2px solid #1A1A1A;
+    border-radius: 20px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 12px;
+    font-style: normal; /* remove default italic of em */
+    transform: rotate(6deg);
+}
+.side-nav .check-band {
+    height: 20px;
+    border-top: 3px solid #1A1A1A;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    border-top: 3px solid #1A1A1A;
+}
+footer .check-band {
+    border-bottom: 3px solid #1A1A1A;
+}
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+}
+.footer-inner .logo {
+    font-size: 26px;
+}
+.slogan {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 15px;
+}
+.sns {
+    display: flex;
+    gap: 10px;
+}
+.sns img {
+    width: 36px;
+}
+
+/* ===== BANNER (common) ===== */
+.banner {
+    position: relative; /* base for the sign and character */
+    height: 380px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-bottom: 3px solid #1A1A1A;
+    overflow: hidden;
+}
+
+/* Sign: fixed to the bottom-left corner */
+.banner-sign {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36%;
+    max-width: 560px;
+}
+
+/* Center area: between the sign and the character */
+.banner-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 0 22% 0 38%;
+}
+
+/* Title block */
+.banner-title {
+    width: 100%;
+    text-align: center;
+}
+.banner-title h2 img {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    transform: rotate(-4deg);
+}
+
+/* Yellow underline */
+.title-bar {
+    display: block;
+    width: 70%;
+    height: 14px;
+    margin: 12px auto 16px;
+    background: #F7C948;
+    border-radius: 10px;
+    transform: rotate(-4deg);
+}
+
+/* Subtitle */
+.banner-sub {
+    color: #fff;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+/* Character: right side, close to the title */
+.banner-cha {
+    position: absolute;
+    right: 4%;
+    bottom: 10%;
+    width: 17%;
+    max-width: 260px;
+    animation: float 1.2s ease-in-out infinite alternate;
+}
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-14px);
+    }
+}
+
+/* ===== BANNER (per page) ===== */
+.banner-club {
+    background-image: url('img/bg_club.jpg');
+}
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-14px);
+    }
+}
+
+/* ===== BANNER (per page) ===== */
+.banner-club {
+    background-image: url('img/bg_club.jpg');
+}
+/* ===== SECTION (common) ===== */
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 40px;
+}
+/* Section title */
+.sec-title {
+    position: relative; /* base for the sparkle */
+    display: inline-block;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 56px;
+    font-weight: 400;
+    line-height: .95;
+    transform: rotate(-4deg);
+}
+/* Sparkle next to the title */
+.spark {
+    position: absolute;
+    top: -14px;
+    right: -36px;
+    color: #F2B705;
+    font-size: 30px;
+}
+/* Yellow underline */
+.sec-bar {
+    display: block;
+    width: 160px;
+    height: 12px;
+    margin-top: 12px;
+    background: #F7C948;
+    border-radius: 8px;
+    transform: rotate(-4deg);
+}
+
+/* ===== ABOUT ===== */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+.about-text {
+    width: 45%;
+}
+.about-catch {
+    margin: 28px 0 12px;
+    color: #D8383A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 22px;
+}
+.about-desc {
+    margin-bottom: 18px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.about-goal li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/* Cloud + characters */
+.about-pic {
+    position: relative; /* base for the characters */
+    width: 55%;
+}
+.about-bg {
+    width: 100%;
+}
+.cha {
+    position: absolute;
+    bottom: 14%;
+}
+.cha1 {
+    left: 8%;
+    width: 22%;
+}
+.cha2 {
+    left: 29%;
+    width: 20%;
+}
+.cha3 {
+    left: 46%;
+    width: 28%;
+}
+.cha4 {
+    left: 73%;
+    width: 17%;
+}
+/* Bounce only the hovered character */
+.cha:hover {
+    animation: bounce .45s ease infinite alternate;
+}
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-20px);
+    }
+}
+/* ===== HISTORY ===== */
+.history-box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 48px;
+    background: #F9DF7B;
+    border: 3px solid #1A1A1A;
+    border-radius: 90px 60px 110px 70px; /* uneven corners for a cloud-like shape */
+}
+
+/* Founder column */
+.history-founder {
+    position: relative; /* base for the title tag */
+    width: 30%;
+}
+.history-tag {
+    position: absolute;
+    top: -30px;
+    left: -10px;
+    z-index: 2;
+    padding: 8px 16px;
+    background: #F6C3CF;
+    border: 3px solid #1A1A1A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: .95;
+    transform: rotate(-6deg);
+}
+.founder-link {
+    display: block;
+    margin-top: 50px;
+    transition: transform .25s ease;
+}
+.founder-link:hover {
+    transform: scale(1.04) rotate(-1.5deg);
+}
+.founder-name {
+    margin-top: 12px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+}
+.founder-tag {
+    margin-right: 8px;
+    padding: 2px 10px;
+    background: #F6C3CF;
+    border: 2px solid #1A1A1A;
+    font-size: 14px;
+}
+
+/* Story column */
+.history-story {
+    width: 35%;
+}
+.history-story h3 {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+.story-bar {
+    display: block;
+    width: 230px;
+    height: 8px;
+    margin: 6px 0 18px;
+    background: #F7C948;
+    border: 2px solid #1A1A1A;
+    border-radius: 6px;
+}
+.history-story p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.click-hint {
+    margin-top: 14px;
+    color: #D8383A;
+    font-size: 14px;
+}
+
+/* Timeline column */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 35%;
+    padding-left: 24px;
+    border-left: 4px solid #1A1A1A; /* vertical line */
+    list-style: none;
+}
+.timeline li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+}
+.timeline li:last-child {
+    font-weight: 700; /* highlight the latest year */
+}
+.year {
+    margin-left: -50px; /* sit on the vertical line */
+    padding: 3px 12px;
+    background: #fff;
+    border: 3px solid #1A1A1A;
+    border-radius: 20px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 16px;
+}
+.year-now {
+    background: #D8383A;
+    color: #fff;
+}
+
+/* ===== MODAL (founder popup) ===== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background: rgba(26, 26, 26, .6);
+}
+.modal:target {
+    display: flex; /* show when the URL ends with #founder */
+}
+.modal-content {
+    position: relative;
+    width: 90%;
+    max-width: 620px;
+    padding: 36px 40px;
+    background: #FFFDF7;
+    border: 3px solid #1A1A1A;
+    border-radius: 26px 20px 28px 22px;
+}
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 34px;
+}
+.modal-content h3 {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+.modal-content h3 span {
+    color: #6B5E4A;
+    font-size: 16px;
+}
+.modal-info {
+    margin: 6px 0 16px;
+    color: #6B5E4A;
+    font-size: 14px;
+}
+.modal-content p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+/* ===== SECTION (common): left title column ===== */
+.sec-head {
+    width: 22%;
+}
+.sec-desc {
+    margin-top: 22px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ===== RULES ===== */
+.rules {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+.rule-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 18px;
+    width: 78%;
+}
+.rule-card {
+    padding: 22px 16px;
+    border: 3px solid #1A1A1A;
+    border-radius: 26px 20px 28px 22px;
+    text-align: center;
+    transition: transform .25s ease;
+}
+.rule-card:hover {
+    transform: scale(1.04) rotate(-1.5deg);
+}
+/* Card colors */
+.rule-card:nth-child(1) { background: #FDE3EA; }
+.rule-card:nth-child(2) { background: #E3F0FC; }
+.rule-card:nth-child(3) { background: #FFF1BF; }
+.rule-card:nth-child(4) { background: #FDE3EA; }
+.rule-num {
+    display: block;
+    color: #D8383A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 34px;
+    text-align: left;
+}
+.rule-card img {
+    height: 90px;
+    margin: 6px auto 14px;
+}
+.rule-card h3 {
+    margin-bottom: 10px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+.rule-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ===== MEMBERSHIP ===== */
+.member-box {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    padding: 44px;
+    background: #F6C3CF;
+    border: 3px solid #1A1A1A;
+    border-radius: 80px 110px 70px 100px;
+}
+.member-text {
+    width: 30%;
+}
+.member-text .sec-title {
+    font-size: 46px;
+}
+.member-catch {
+    margin: 24px 0 10px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 22px;
+}
+.member-list li {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Member card */
+.member-card {
+    position: relative; /* base for everything inside the card */
+    width: 36%;
+    height: 220px;
+    background: #F9DF7B;
+    border: 4px solid #1A1A1A;
+    border-radius: 24px;
+    overflow: hidden;
+    transform: rotate(-4deg);
+    transition: transform .25s ease;
+}
+.member-card:hover {
+    transform: rotate(-2deg) scale(1.03);
+}
+/* Glossy highlight */
+.shine {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    width: 50px;
+    height: 34px;
+    border-top: 7px solid #fff;
+    border-left: 7px solid #fff;
+    border-radius: 26px 0 0 0;
+    opacity: .8;
+}
+.shine-dot {
+    position: absolute;
+    top: 12px;
+    left: 72px;
+    z-index: 2;
+    width: 7px;
+    height: 7px;
+    background: #fff;
+    border-radius: 50%;
+}
+.card-photo {
+    position: absolute;
+    top: 30px;
+    left: 24px;
+    width: 110px;
+    height: 120px;
+    background: #F7C948;
+    border: 3px solid #1A1A1A;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.card-photo img {
+    width: 100%;
+    margin-top: 10px;
+}
+.card-title {
+    position: absolute;
+    top: 34px;
+    left: 150px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 26px;
+    line-height: 1.05;
+}
+.card-title .reg {
+    top: -14px;
+    font-size: 12px;
+}
+.card-check {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 55%;
+    height: 28px;
+    background: url('img/bg_check.png') repeat-x;
+    border-top: 3px solid #1A1A1A;
+}
+.card-barcode {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    padding: 8px 10px;
+    background: #fff;
+    border-radius: 8px;
+}
+/* Barcode: thin bars with different widths */
+.barcode {
+    display: flex;
+    gap: 3px;
+    height: 44px;
+}
+.barcode span {
+    display: block;
+    width: 2px;
+    background: #1A1A1A;
+}
+.barcode span:nth-child(3n) { width: 5px; }
+.barcode span:nth-child(4n) { width: 3px; }
+.barcode span:nth-child(7n) { width: 7px; }
+.barcode-num {
+    margin-top: 4px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+/* Benefits */
+.member-benefit {
+    width: 34%;
+}
+.benefit-title {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 4px 16px;
+    background: #F7C948;
+    border: 3px solid #1A1A1A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 18px;
+    transform: rotate(-3deg);
+}
+.benefit-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    text-align: center;
+}
+.benefit-list img {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 8px;
+}
+.benefit-list span {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* ===== ACTIVITIES ===== */
+.activities {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+.act-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    width: 78%;
+}
+.act-card {
+    display: flex;
+    flex-direction: column; /* image on top, text below */
+    transition: transform .25s ease;
+}
+.act-card:hover {
+    transform: scale(1.04) rotate(-1.5deg);
+}
+.act-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* fill without stretching */
+    object-position: top;
+    border: 3px solid #1A1A1A;
+    border-bottom: none;
+    border-radius: 200px 200px 0 0; /* arch shape */
+}
+.act-text {
+    flex: 1; /* same height for all 3 cards */
+    padding: 16px;
+    background: #FFFDF7;
+    border: 3px solid #1A1A1A;
+    border-radius: 0 0 20px 20px;
+    text-align: center;
+}
+.act-text h3 {
+    margin-bottom: 6px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+.act-text p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* ===== BANNER (MENU) ===== */
+.banner-menu {
+    background-color: #F7C948; /* shown until bg_menu.jpg is added */
+    background-image: url('img/bg_menu.jpg');
+}
+
+/* ===== SECTION (common): horizontal title row ===== */
+.sec-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+}
+.sec-top-left {
+    display: flex;
+    align-items: flex-end;
+    gap: 32px;
+}
+.sec-top .sec-desc {
+    margin: 0 0 8px;
+    padding-left: 18px;
+    border-left: 3px solid #1A1A1A;
+}
+/* Ribbon label on the right */
+.sec-ribbon {
+    padding: 8px 24px;
+    border: 3px solid #1A1A1A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+    transform: rotate(-3deg);
+}
+.ribbon-white {
+    background: #FFFDF7;
+}
+.ribbon-pink {
+    background: #F6C3CF;
+}
+.ribbon-blue {
+    background: #3E86DB;
+    color: #fff;
+}
+
+/* ===== EGG DISHES ===== */
+.dish-list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+}
+.dish-card {
+    padding: 20px 12px 18px;
+    background: #FFFDF7;
+    border: 3px solid #1A1A1A;
+    border-radius: 90px 90px 24px 24px; /* arch top */
+    text-align: center;
+    transition: transform .25s ease;
+}
+.dish-card:hover {
+    transform: scale(1.05) rotate(-1.5deg);
+}
+.flag {
+    height: 26px;
+    margin: 0 auto 4px;
+}
+.country {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 13px;
+}
+.dish-img {
+    width: 100%;
+    height: 110px;
+    margin: 10px auto;
+    object-fit: contain;
+}
+.dish-card h3 {
+    margin-bottom: 8px;
+    color: #D8383A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.05;
+}
+.dish-card p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ===== EGG RECIPES ===== */
+.recipe-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+.recipe-card {
+    padding: 22px;
+    background: #FFFDF7;
+    border: 3px solid #1A1A1A;
+    border-radius: 26px 20px 28px 22px;
+    transition: transform .25s ease;
+}
+.recipe-card:hover {
+    transform: scale(1.03) rotate(-1deg);
+}
+.recipe-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+.recipe-num {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 46px;
+    height: 46px;
+    background: #D8383A;
+    color: #fff;
+    border: 3px solid #1A1A1A;
+    border-radius: 50%;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+}
+.recipe-top h3 {
+    color: #D8383A;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.05;
+}
+.recipe-tags span {
+    display: inline-block;
+    margin: 6px 6px 0 0;
+    padding: 1px 10px;
+    border: 2px solid #1A1A1A;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.recipe-tags .tag-level {
+    background: #F7C948;
+}
+.recipe-card img {
+    width: 100%;
+    height: 130px;
+    margin: 16px auto;
+    object-fit: contain;
+}
+.ing-title {
+    text-align: center;
+}
+.ing-title span {
+    padding: 2px 12px;
+    background: #F7C948;
+    border: 2px solid #1A1A1A;
+    border-radius: 20px;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 13px;
+}
+.ing {
+    margin: 8px 0 14px;
+    font-size: 14px;
+    text-align: center;
+}
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 14px;
+    border-top: 2px dashed #1A1A1A;
+    list-style: none;
+}
+.steps li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+.steps li span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    background: #D8383A;
+    color: #fff;
+    border-radius: 50%;
+    font-family: 'Lilita One', sans-serif;
+    font-size: 13px;
+}
+
+/* ===== EGG TIPS ===== */
+.tips-wrap {
+    display: flex;
+    align-items: flex-end;
+    gap: 22px;
+}
+.tips-cha {
+    width: 15%;
+}
+.tip-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    width: 85%;
+}
+.tip-card {
+    padding: 20px 16px;
+    background: #FBF4E3;
+    border: 3px solid #1A1A1A;
+    border-radius: 26px 20px 28px 22px;
+    text-align: center;
+}
+.tip-card h3 {
+    margin-bottom: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+.tip-card img {
+    height: 90px;
+    margin: 0 auto 12px;
+    object-fit: contain;
+}
+.tip-card p {
+    font-size: 14px;
+    line-height: 1.55;
+}
