@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE EGG CLUB - EGGEO</title>
+    <!-- Google Fonts: Luckiest Guy (English labels) + Fredoka (cute side notes) + Noto Sans KR (Korean body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&family=Luckiest+Guy&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- One external stylesheet for all pages -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="wrap">
+
+    <!-- ===== HEADER (same as index.html, "on" moved to EGGEO) ===== -->
+    <header>
+        <h1 class="logo"><a href="index.html">THE EGG CLUB<span class="reg">&reg;</span></a></h1>
+
+        <nav class="top-nav">
+            <ul>
+                <li><a href="index.html">THE CLUB</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="eggeo.html" class="on">EGGEO</a></li>
+            </ul>
+        </nav>
+
+        <input type="checkbox" id="navToggle">
+        <label for="navToggle" class="hamburger">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </label>
+        <label for="navToggle" class="dim"></label>
+
+        <nav class="side-nav">
+            <span class="ring ring1"></span>
+            <span class="ring ring2"></span>
+            <p class="nav-title">WHERE TO, MEMBER?</p>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <img src="img/icon_nav1.png" alt="">
+                        <span class="nav-text"><strong>THE CLUB</strong><span>우리 클럽을 소개합니다</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="menu.html">
+                        <img src="img/icon_nav2.png" alt="">
+                        <span class="nav-text"><strong>MENU</strong><span>계란 요리 &amp; 레시피</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="eggeo.html">
+                        <img src="img/icon_nav3.png" alt="">
+                        <span class="nav-text"><strong>EGGEO</strong><span>계란 맛집 탐방</span></span>
+                    </a>
+                    <em class="badge">NOW HERE!</em>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== BANNER ===== -->
+        <section class="banner banner-eggeo">
+            <h2 class="banner-title"><img src="img/title_eggeo.png" alt="EGGEO - EXPLORE THE WORLD OF EGGS!"></h2>
+            <img class="banner-side side-left" src="img/img_sign.png" alt="THE EGG CLUB 표지판">
+            <img class="banner-side side-right" src="img/cha_banner_eggeo.png" alt="지도를 든 셰프 계란">
+            <!-- Checker counter at the bottom of the banner (characters lean on it) -->
+            <div class="banner-counter"></div>
+        </section>
+
+        <!-- ===== EGG MAP ===== -->
+        <section class="section egg-map" id="map">
+            <div class="sec-top">
+                <h2 class="sec-title-img"><img src="img/title_map.png" alt="EGG MAP"></h2>
+                <p class="sec-line">에그시티의 다양한 계란 맛집을<br>지도로 만나보세요! 핀을 눌러보세요.</p>
+                <p class="ribbon ribbon-pink"><span></span>EGG CITY MAP</p>
+            </div>
+
+            <!-- Map image + pins (links) + popups (:target) -->
+            <div class="map-box">
+                <img class="map-img" src="img/img_map.png" alt="에그시티 지도">
+
+                <a href="#pop1" class="pin pin1"><img src="img/icon_pin.png" alt=""><span>Sunny Side Café</span></a>
+                <a href="#pop2" class="pin pin2"><img src="img/icon_pin.png" alt=""><span>Hard Boiled Diner</span></a>
+                <a href="#pop3" class="pin pin3"><img src="img/icon_pin.png" alt=""><span>The Little Nest</span></a>
+                <a href="#pop4" class="pin pin4"><img src="img/icon_pin.png" alt=""><span>Over Easy Kitchen</span></a>
+
+                <div id="pop1" class="map-pop">
+                    <a href="#map" class="pop-close">&times;</a>
+                    <h3>Sunny Side Café</h3>
+                    <p>EGG CITY 노른자구 · 08:00–15:00</p>
+                    <p>대표 메뉴 : 에그 베네딕트</p>
+                    <p class="pop-tip">회원 꿀팁 : 창가 자리는 오전 10시 전에 가야 앉을 수 있어요!</p>
+                </div>
+                <div id="pop2" class="map-pop">
+                    <a href="#map" class="pop-close">&times;</a>
+                    <h3>Hard Boiled Diner</h3>
+                    <p>EGG CITY 흰자동 · 07:00–22:00</p>
+                    <p>대표 메뉴 : 스크램블 플래터</p>
+                    <p class="pop-tip">회원 꿀팁 : 주크박스 노래 한 곡은 무료로 틀 수 있어요!</p>
+                </div>
+                <div id="pop3" class="map-pop">
+                    <a href="#map" class="pop-close">&times;</a>
+                    <h3>The Little Nest</h3>
+                    <p>EGG CITY 껍질로 · 10:00–18:00</p>
+                    <p>대표 메뉴 : 치즈 오믈렛</p>
+                    <p class="pop-tip">회원 꿀팁 : 오믈렛은 하루 30개 한정이에요!</p>
+                </div>
+                <div id="pop4" class="map-pop">
+                    <a href="#map" class="pop-close">&times;</a>
+                    <h3>Over Easy Kitchen</h3>
+                    <p>EGG CITY 반숙동 · 11:00–21:00</p>
+                    <p>대표 메뉴 : 에그 팬케이크</p>
+                    <p class="pop-tip">회원 꿀팁 : 금요일엔 계란 토핑이 무료예요!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LOCAL SPOTS ===== -->
+        <section class="section spots">
+            <div class="sec-top">
+                <h2 class="sec-title-img"><img src="img/title_spots.png" alt="LOCAL SPOTS"></h2>
+                <p class="sec-line">에그시티의 대표 계란 맛집들을<br>소개합니다!</p>
+                <img class="peek-group" src="img/cha_peek_group.png" alt="">
+            </div>
+            <ul class="spot-list">
+                <li class="spot-card">
+                    <span class="spot-num">01</span>
+                    <img class="spot-img" src="img/spot_1.jpg" alt="Sunny Side Café 외관">
+                    <div class="spot-text">
+                        <h3>Sunny Side Café</h3>
+                        <p class="rating"><span class="star">★</span>4.8</p>
+                        <p class="spot-desc">햇살이 잘 드는 브런치 카페.<br>다양한 계란 요리를 즐길 수 있어요!</p>
+                        <ul class="spot-tags"><li>#브런치</li><li>#에그베네딕트</li></ul>
+                    </div>
+                </li>
+                <li class="spot-card">
+                    <span class="spot-num">02</span>
+                    <img class="spot-img" src="img/spot_2.jpg" alt="Hard Boiled Diner 외관">
+                    <div class="spot-text">
+                        <h3>Hard Boiled Diner</h3>
+                        <p class="rating"><span class="star">★</span>4.6</p>
+                        <p class="spot-desc">레트로 무드의 아메리칸 다이너.<br>계란을 활용한 클래식 메뉴가 가득해요!</p>
+                        <ul class="spot-tags"><li>#아메리칸</li><li>#스크램블</li></ul>
+                    </div>
+                </li>
+                <li class="spot-card">
+                    <span class="spot-num">03</span>
+                    <img class="spot-img" src="img/spot_3.jpg" alt="The Little Nest 외관">
+                    <div class="spot-text">
+                        <h3>The Little Nest</h3>
+                        <p class="rating"><span class="star">★</span>4.7</p>
+                        <p class="spot-desc">아늑한 분위기의 홈메이드 스타일 카페.<br>정성 가득한 계란 메뉴를 맛볼 수 있어요!</p>
+                        <ul class="spot-tags"><li>#홈메이드</li><li>#오믈렛</li></ul>
+                    </div>
+                </li>
+                <li class="spot-card">
+                    <span class="spot-num">04</span>
+                    <img class="spot-img" src="img/spot_4.jpg" alt="Over Easy Kitchen 외관">
+                    <div class="spot-text">
+                        <h3>Over Easy Kitchen</h3>
+                        <p class="rating"><span class="star">★</span>4.5</p>
+                        <p class="spot-desc">계란 요리를 다양하게 즐길 수 있는<br>캐주얼 레스토랑.</p>
+                        <ul class="spot-tags"><li>#계란요리</li><li>#팬케이크</li></ul>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ===== SPOT REVIEWS ===== -->
+        <!-- Each card = hidden checkbox + label. Checked → long text shows, heart turns red -->
+        <section class="section reviews">
+            <div class="sec-top">
+                <h2 class="sec-title-img"><img src="img/title_reviews.png" alt="SPOT REVIEWS"></h2>
+                <p class="sec-line">직접 다녀온 멤버들의<br>생생한 후기를 확인해보세요! (카드를 누르면 펼쳐져요)</p>
+                <img class="deco-pan" src="img/deco_pan.png" alt="">
+            </div>
+            <div class="review-wrap">
+                <img class="review-cha" src="img/cha_review.png" alt="셰프 계란 캐릭터">
+                <ul class="review-list">
+                    <li class="review-card">
+                        <input type="checkbox" id="review1" class="review-toggle">
+                        <label for="review1">
+                            <span class="review-top">
+                                <img src="img/profile_1.png" alt="">
+                                <span class="review-name">eggluver<span class="review-star">★★★★★</span></span>
+                            </span>
+                            <span class="review-text">에그베네딕트가 진짜.. 소스도 부드럽고 분위기도 너무 좋아요!</span>
+                            <span class="review-more">주말 오전에 갔는데 창가 자리에 햇살이 가득 들어와서 기분까지 좋아졌어요. 수란을 톡 터뜨리면 노른자가 흐르는데 소스랑 같이 먹으니 고소함이 두 배! 웨이팅이 조금 있었지만 기다릴 만했어요.</span>
+                            <span class="review-bottom">Sunny Side Café<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
+                        </label>
+                    </li>
+                    <li class="review-card">
+                        <input type="checkbox" id="review2" class="review-toggle">
+                        <label for="review2">
+                            <span class="review-top">
+                                <img src="img/profile_2.png" alt="">
+                                <span class="review-name">yolkie<span class="review-star">★★★★☆</span></span>
+                            </span>
+                            <span class="review-text">스크램블 진짜 부드럽고 간도 딱이에요. 또 갈 거예요!</span>
+                            <span class="review-more">레트로한 인테리어라 사진 찍기도 좋아요. 다음엔 팬케이크도 꼭 먹어볼래요.</span>
+                            <span class="review-bottom">Hard Boiled Diner<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
+                        </label>
+                    </li>
+                    <li class="review-card">
+                        <input type="checkbox" id="review3" class="review-toggle">
+                        <label for="review3">
+                            <span class="review-top">
+                                <img src="img/profile_3.png" alt="">
+                                <span class="review-name">sunnyegg<span class="review-star">★★★★★</span></span>
+                            </span>
+                            <span class="review-text">오믈렛이 폭신폭신! 계란 요리 좋아하면 무조건 추천해요.</span>
+                            <span class="review-more">치즈가 쭉 늘어나는 오믈렛이라 아이들도 좋아할 것 같아요. 한정 수량이라 일찍 가는 걸 추천!</span>
+                            <span class="review-bottom">The Little Nest<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
+                        </label>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-inner">
+            <p class="logo">THE EGG CLUB<span class="reg">&reg;</span></p>
+            <p class="slogan">A VERY SERIOUS CLUB ABOUT EGGS.</p>
+            <ul class="sns">
+                <li><a href="https://www.youtube.com" target="_blank">YT</a></li>
+                <li><a href="https://www.instagram.com" target="_blank">IG</a></li>
+                <li><a href="https://twitter.com" target="_blank">TW</a></li>
+                <li><a href="https://www.facebook.com" target="_blank">FB</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>

@@ -4,217 +4,208 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>THE EGG CLUB - MENU</title>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
-    <!-- Stylesheet -->
+    <!-- Google Fonts: Luckiest Guy (English labels) + Fredoka (cute side notes) + Noto Sans KR (Korean body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&family=Luckiest+Guy&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- One external stylesheet for all pages -->
     <link href="style.css" rel="stylesheet">
 </head>
 <body>
 <div id="wrap">
 
-    <!-- ===== HEADER ===== -->
+    <!-- ===== HEADER (same as index.html, "on" moved to MENU) ===== -->
     <header>
-        <!-- Logo -->
         <h1 class="logo"><a href="index.html">THE EGG CLUB<span class="reg">&reg;</span></a></h1>
 
-        <!-- Hamburger menu (checkbox toggle) -->
+        <nav class="top-nav">
+            <ul>
+                <li><a href="index.html">THE CLUB</a></li>
+                <li><a href="menu.html" class="on">MENU</a></li>
+                <li><a href="eggeo.html">EGGEO</a></li>
+            </ul>
+        </nav>
+
         <input type="checkbox" id="navToggle">
         <label for="navToggle" class="hamburger">
             <span class="line line1"></span>
             <span class="line line2"></span>
             <span class="line line3"></span>
         </label>
-        <!-- Dim overlay: click to close the menu -->
         <label for="navToggle" class="dim"></label>
 
-        <!-- Menu panel -->
         <nav class="side-nav">
+            <span class="ring ring1"></span>
+            <span class="ring ring2"></span>
             <p class="nav-title">WHERE TO, MEMBER?</p>
             <ul>
-                <li><a href="index.html"><strong>CLUB</strong><span>우리 클럽을 소개합니다</span></a></li>
                 <li>
-                    <a href="menu.html"><strong>MENU</strong><span>계란 요리 &amp; 레시피</span></a>
+                    <a href="index.html">
+                        <img src="img/icon_nav1.png" alt="">
+                        <span class="nav-text"><strong>THE CLUB</strong><span>우리 클럽을 소개합니다</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="menu.html">
+                        <img src="img/icon_nav2.png" alt="">
+                        <span class="nav-text"><strong>MENU</strong><span>계란 요리 &amp; 레시피</span></span>
+                    </a>
                     <em class="badge">NOW HERE!</em>
                 </li>
-                <li><a href="eggeo.html"><strong>EGGEO</strong><span>계란 맛집 탐방</span></a></li>
+                <li>
+                    <a href="eggeo.html">
+                        <img src="img/icon_nav3.png" alt="">
+                        <span class="nav-text"><strong>EGGEO</strong><span>계란 맛집 탐방</span></span>
+                    </a>
+                </li>
             </ul>
-            <div class="check-band"></div>
         </nav>
     </header>
 
-    <!-- ===== MAIN ===== -->
     <main>
 
-        <!-- Banner -->
+        <!-- ===== BANNER ===== -->
         <section class="banner banner-menu">
-            <div class="banner-inner">
-                <img class="banner-sign" src="img/img_sign.png" alt="THE EGG CLUB sign">
-                <div class="banner-title">
-                    <h2><img src="img/title_menu.png" alt="MENU"></h2>
-                    <span class="title-bar"></span>
-                    <p class="banner-sub">EGG DISHES, RECIPES<br>AND USEFUL TIPS!</p>
-                </div>
-                <img class="banner-cha" src="img/cha_menu.png" alt="Egg character reading a recipe book">
-            </div>
+            <h2 class="banner-title"><img src="img/title_menu.png" alt="MENU - EGG DISHES, RECIPES AND USEFUL TIPS!"></h2>
+            <img class="banner-sticker sticker-left" src="img/sticker_menu.png" alt="EGG RECIPES, TIPS &amp; MORE!">
+            <img class="banner-side side-left" src="img/cha_banner_menu1.png" alt="프라이팬을 든 셰프 계란">
+            <img class="banner-side side-right" src="img/cha_banner_menu2.png" alt="샌드위치를 든 스크램블 계란">
+            <!-- Checker counter at the bottom of the banner (characters lean on it) -->
+            <div class="banner-counter"></div>
         </section>
 
-        <!-- Egg dishes -->
+        <!-- ===== 01 EGG DISHES ===== -->
         <section class="section dishes">
             <div class="sec-top">
-                <div class="sec-top-left">
-                    <div>
-                        <h2 class="sec-title">EGG<br>DISHES<span class="spark">✦</span></h2>
-                        <span class="sec-bar"></span>
-                    </div>
-                    <p class="sec-desc">세계 각국의<br>다양한 계란 요리를 만나보세요!</p>
-                </div>
-                <p class="sec-ribbon ribbon-white">A WORLD OF EGG DISHES!</p>
+                <h2 class="pill"><span class="pill-num">01</span>EGG DISHES</h2>
+                <p class="sec-desc">세계 각국의 다양한 계란 요리를 만나보세요!</p>
+                <p class="ribbon ribbon-yellow"><span></span>A WORLD OF EGG DISHES!</p>
             </div>
             <ul class="dish-list">
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_tn.png" alt="Flag of Tunisia">
+                    <img class="flag" src="img/flag_tn.png" alt="">
                     <p class="country">TUNISIA</p>
-                    <img class="dish-img" src="img/food_1.png" alt="Shakshuka">
+                    <img class="dish-img" src="img/food_1.png" alt="샥슈카">
                     <h3>SHAKSHUKA</h3>
-                    <p>토마토소스에 계란을 넣어 익힌, 매콤하고 든든한 요리</p>
+                    <p class="dish-desc">토마토소스에 계란을 넣어 익힌, 매콤하고 든든한 요리</p>
                 </li>
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_jp.png" alt="Flag of Japan">
+                    <img class="flag" src="img/flag_jp.png" alt="">
                     <p class="country">JAPAN</p>
-                    <img class="dish-img" src="img/food_2.png" alt="Tamagoyaki">
+                    <img class="dish-img" src="img/food_2.png" alt="타마고야키">
                     <h3>TAMAGOYAKI</h3>
-                    <p>달걀을 여러 겹으로 말아 만든 부드럽고 달콤한 요리</p>
+                    <p class="dish-desc">달걀을 여러 겹으로 말아 만든 부드럽고 달콤한 요리</p>
                 </li>
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_us.png" alt="Flag of the USA">
+                    <img class="flag" src="img/flag_us.png" alt="">
                     <p class="country">USA</p>
-                    <img class="dish-img" src="img/food_3.png" alt="Eggs Benedict">
+                    <img class="dish-img" src="img/food_3.png" alt="에그 베네딕트">
                     <h3>EGGS BENEDICT</h3>
-                    <p>잉글리시 머핀 위에 수란과 홀랜다이즈 소스를 올린 클래식 브런치</p>
+                    <p class="dish-desc">잉글리시 머핀 위에 수란과 홀랜다이즈 소스를 올린 클래식 브런치</p>
                 </li>
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_tr.png" alt="Flag of Türkiye">
-                    <p class="country">TÜRKIYE</p>
-                    <img class="dish-img" src="img/food_4.png" alt="Menemen">
+                    <img class="flag" src="img/flag_tr.png" alt="">
+                    <p class="country">TÜRKİYE</p>
+                    <img class="dish-img" src="img/food_4.png" alt="메네멘">
                     <h3>MENEMEN</h3>
-                    <p>토마토와 고추를 계란과 함께 볶은 튀르키예식 가정 요리</p>
+                    <p class="dish-desc">토마토와 고추를 계란과 함께 볶은 튀르키예식 가정 요리</p>
                 </li>
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_uk.png" alt="Flag of the UK">
+                    <img class="flag" src="img/flag_uk.png" alt="">
                     <p class="country">UK</p>
-                    <img class="dish-img" src="img/food_5.png" alt="Scotch egg">
+                    <img class="dish-img" src="img/food_5.png" alt="스카치 에그">
                     <h3>SCOTCH EGG</h3>
-                    <p>삶은 계란을 고기 반죽으로 감싸 튀긴 영국의 대표 간식</p>
+                    <p class="dish-desc">삶은 계란을 고기 반죽으로 감싸 튀긴 영국의 대표 간식</p>
                 </li>
                 <li class="dish-card">
-                    <img class="flag" src="img/flag_kr.png" alt="Flag of Korea">
+                    <img class="flag" src="img/flag_kr.png" alt="">
                     <p class="country">KOREA</p>
-                    <img class="dish-img" src="img/food_6.png" alt="Gyeran-jjim">
+                    <img class="dish-img" src="img/food_6.png" alt="계란찜">
                     <h3>GYERAN-JJIM</h3>
-                    <p>부드럽고 촉촉하게 쪄낸 한국의 대표 계란 요리</p>
+                    <p class="dish-desc">부드럽고 촉촉하게 쪄낸 한국의 대표 계란 요리</p>
                 </li>
             </ul>
         </section>
 
-        <!-- Egg recipes -->
+        <!-- ===== 02 EGG RECIPES ===== -->
         <section class="section recipes">
             <div class="sec-top">
-                <div class="sec-top-left">
-                    <div>
-                        <h2 class="sec-title">EGG<br>RECIPES<span class="spark">✦</span></h2>
-                        <span class="sec-bar"></span>
-                    </div>
-                    <p class="sec-desc">집에서도 쉽게!<br>간단하고 맛있는 계란 레시피.</p>
-                </div>
-                <p class="sec-ribbon ribbon-pink">LET'S GET COOKING!</p>
+                <h2 class="pill"><span class="pill-num">02</span>EGG RECIPES</h2>
+                <p class="sec-desc">집에서도 쉽게! 간단하고 맛있는 계란 레시피.</p>
+                <p class="ribbon ribbon-pink"><span></span>LET'S GET COOKING!</p>
             </div>
+            <!-- Chef peeks over the top edge of the last card -->
+            <div class="recipe-wrap">
+            <img class="peek-cha" src="img/cha_peek_chef.png" alt="카드 위로 빼꼼 보는 셰프 계란">
             <ul class="recipe-list">
                 <li class="recipe-card">
-                    <div class="recipe-top">
-                        <span class="recipe-num">01</span>
-                        <div>
-                            <h3>SCRAMBLED EGGS</h3>
-                            <p class="recipe-tags"><span>5 MIN</span><span class="tag-level">EASY</span></p>
-                        </div>
-                    </div>
-                    <img src="img/recipe_1.png" alt="Scrambled eggs">
-                    <p class="ing-title"><span>INGREDIENTS</span></p>
-                    <p class="ing">Egg, Milk, Butter, Salt</p>
+                    <span class="recipe-num">01</span>
+                    <h3>SCRAMBLED EGGS</h3>
+                    <ul class="recipe-tags"><li>5 MIN</li><li class="level">EASY</li></ul>
+                    <img class="recipe-img" src="img/recipe_1.png" alt="스크램블 에그">
+                    <p class="ing-title">INGREDIENTS</p>
+                    <p class="ing-list">Egg, Milk, Butter, Salt</p>
                     <ol class="steps">
-                        <li><span>1</span>계란을 풀고 우유를 넣는다.</li>
-                        <li><span>2</span>버터를 두른 팬에 붓는다.</li>
-                        <li><span>3</span>부드럽게 저어 익힌다.</li>
+                        <li><span class="step-num">1</span>계란을 풀고 우유를 넣는다.</li>
+                        <li><span class="step-num">2</span>버터를 두른 팬에 붓는다.</li>
+                        <li><span class="step-num">3</span>부드럽게 저어 익힌다.</li>
                     </ol>
                 </li>
                 <li class="recipe-card">
-                    <div class="recipe-top">
-                        <span class="recipe-num">02</span>
-                        <div>
-                            <h3>EGG MAYO SANDWICH</h3>
-                            <p class="recipe-tags"><span>10 MIN</span><span class="tag-level">EASY</span></p>
-                        </div>
-                    </div>
-                    <img src="img/recipe_2.png" alt="Egg mayo sandwich">
-                    <p class="ing-title"><span>INGREDIENTS</span></p>
-                    <p class="ing">Egg, Mayonnaise, Bread, Salt</p>
+                    <span class="recipe-num">02</span>
+                    <h3>EGG MAYO SANDWICH</h3>
+                    <ul class="recipe-tags"><li>10 MIN</li><li class="level">EASY</li></ul>
+                    <img class="recipe-img" src="img/recipe_2.png" alt="에그마요 샌드위치">
+                    <p class="ing-title">INGREDIENTS</p>
+                    <p class="ing-list">Egg, Mayonnaise, Bread, Salt</p>
                     <ol class="steps">
-                        <li><span>1</span>삶은 계란을 으깨어 마요네즈와 섞는다.</li>
-                        <li><span>2</span>식빵에 속을 듬뿍 올린다.</li>
-                        <li><span>3</span>반으로 잘라 완성!</li>
+                        <li><span class="step-num">1</span>삶은 계란을 으깨 마요네즈와 섞는다.</li>
+                        <li><span class="step-num">2</span>식빵에 속을 듬뿍 올린다.</li>
+                        <li><span class="step-num">3</span>반으로 잘라 완성!</li>
                     </ol>
                 </li>
                 <li class="recipe-card">
-                    <div class="recipe-top">
-                        <span class="recipe-num">03</span>
-                        <div>
-                            <h3>CHEESE OMELETTE</h3>
-                            <p class="recipe-tags"><span>10 MIN</span><span class="tag-level">NORMAL</span></p>
-                        </div>
-                    </div>
-                    <img src="img/recipe_3.png" alt="Cheese omelette">
-                    <p class="ing-title"><span>INGREDIENTS</span></p>
-                    <p class="ing">Egg, Cheese, Milk, Salt</p>
+                    <span class="recipe-num">03</span>
+                    <h3>CHEESE OMELETTE</h3>
+                    <ul class="recipe-tags"><li>10 MIN</li><li class="level">NORMAL</li></ul>
+                    <img class="recipe-img" src="img/recipe_3.png" alt="치즈 오믈렛">
+                    <p class="ing-title">INGREDIENTS</p>
+                    <p class="ing-list">Egg, Cheese, Milk, Salt</p>
                     <ol class="steps">
-                        <li><span>1</span>계란을 풀어 간한다.</li>
-                        <li><span>2</span>팬에 붓고 치즈를 올린다.</li>
-                        <li><span>3</span>반으로 접어 익히면 완성!</li>
+                        <li><span class="step-num">1</span>계란을 풀어 간한다.</li>
+                        <li><span class="step-num">2</span>팬에 붓고 치즈를 올린다.</li>
+                        <li><span class="step-num">3</span>반으로 접어 익히면 완성!</li>
                     </ol>
                 </li>
             </ul>
+            </div>
         </section>
 
-        <!-- Egg tips -->
+        <!-- ===== 03 EGG TIPS ===== -->
         <section class="section tips">
             <div class="sec-top">
-                <div class="sec-top-left">
-                    <div>
-                        <h2 class="sec-title">EGG<br>TIPS<span class="spark">✦</span></h2>
-                        <span class="sec-bar"></span>
-                    </div>
-                    <p class="sec-desc">계란을 더 맛있고<br>똑똑하게 즐기는 꿀팁!</p>
-                </div>
-                <p class="sec-ribbon ribbon-blue">LITTLE TIPS, BIG DIFFERENCE!</p>
+                <h2 class="pill"><span class="pill-num">03</span>EGG TIPS</h2>
+                <p class="sec-desc">계란을 더 맛있고 똑똑하게 즐기는 꿀팁!</p>
+                <p class="ribbon ribbon-blue"><span></span>LITTLE TIPS, BIG DIFFERENCE!</p>
             </div>
             <div class="tips-wrap">
-                <img class="tips-cha" src="img/cha_tip.png" alt="Egg character with a magnifying glass">
+                <img class="tips-cha" src="img/cha_tip.png" alt="돋보기를 든 계란 캐릭터">
                 <ul class="tip-list">
                     <li class="tip-card">
-                        <h3>신선한 계란<br>확인하는 법</h3>
+                        <h3>신선한 계란 확인하는 법</h3>
                         <img src="img/tip_1.png" alt="">
                         <p>물에 넣었을 때 가라앉으면 신선해요!</p>
                     </li>
                     <li class="tip-card">
-                        <h3>완벽한 반숙<br>삶는 시간</h3>
+                        <h3>완벽한 반숙 삶는 시간</h3>
                         <img src="img/tip_2.png" alt="">
                         <p>6분: 노른자가 주르륵 흐르는 반숙<br>7분: 쫀득한 반숙</p>
                     </li>
                     <li class="tip-card">
-                        <h3>노른자와 흰자<br>쉽게 분리하는 법</h3>
+                        <h3>노른자와 흰자 쉽게 분리하는 법</h3>
                         <img src="img/tip_3.png" alt="">
                         <p>페트병으로 노른자를 살짝 흡입해 옮겨보세요!</p>
                     </li>
                     <li class="tip-card">
-                        <h3>계란 올바르게<br>보관하는 법</h3>
+                        <h3>계란 올바르게 보관하는 법</h3>
                         <img src="img/tip_4.png" alt="">
                         <p>뾰족한 부분이 아래로 가게 냉장 보관하면 더 오래 신선해요!</p>
                     </li>
@@ -226,16 +217,14 @@
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <div class="check-band"></div>
         <div class="footer-inner">
             <p class="logo">THE EGG CLUB<span class="reg">&reg;</span></p>
-            <p class="slogan">A CLUB FOR PEOPLE WHO LOVE EGGS.</p>
-            <!-- Social links -->
+            <p class="slogan">A VERY SERIOUS CLUB ABOUT EGGS.</p>
             <ul class="sns">
-                <li><a href="#"><img src="img/sns_youtube.png" alt="YouTube"></a></li>
-                <li><a href="#"><img src="img/sns_instagram.png" alt="Instagram"></a></li>
-                <li><a href="#"><img src="img/sns_twitter.png" alt="Twitter"></a></li>
-                <li><a href="#"><img src="img/sns_facebook.png" alt="Facebook"></a></li>
+                <li><a href="https://www.youtube.com" target="_blank">YT</a></li>
+                <li><a href="https://www.instagram.com" target="_blank">IG</a></li>
+                <li><a href="https://twitter.com" target="_blank">TW</a></li>
+                <li><a href="https://www.facebook.com" target="_blank">FB</a></li>
             </ul>
         </div>
     </footer>
