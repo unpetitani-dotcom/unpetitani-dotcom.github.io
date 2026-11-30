@@ -64,6 +64,10 @@
 
         <!-- ===== BANNER ===== -->
         <section class="banner banner-eggeo">
+            <!-- Bushes behind everything (right one is flipped in CSS) -->
+            <img class="banner-bush bush-left" src="img/deco_bush.png" alt="">
+            <img class="banner-bush bush-right" src="img/deco_bush.png" alt="">
+            <img class="banner-bush bush-back" src="img/deco_bush.png" alt="">
             <h2 class="banner-title"><img src="img/title_eggeo.png" alt="EGGEO - EXPLORE THE WORLD OF EGGS!"></h2>
             <img class="banner-side side-left" src="img/img_sign.png" alt="THE EGG CLUB 표지판">
             <img class="banner-side side-right" src="img/cha_banner_eggeo.png" alt="지도를 든 셰프 계란">
@@ -71,60 +75,84 @@
             <div class="banner-counter"></div>
         </section>
 
-        <!-- ===== EGG MAP ===== -->
+        <!-- ===== 01 EGG MAP ===== -->
         <section class="section egg-map" id="map">
             <div class="sec-top">
-                <h2 class="sec-title-img"><img src="img/title_map.png" alt="EGG MAP"></h2>
-                <p class="sec-line">에그시티의 다양한 계란 맛집을<br>지도로 만나보세요! 핀을 눌러보세요.</p>
-                <p class="ribbon ribbon-pink"><span></span>EGG CITY MAP</p>
+                <h2 class="pill"><span class="pill-num">01</span>EGG MAP</h2>
+                <p class="sec-desc">에그시티의 계란 맛집을 지도로 만나보세요! 핀을 눌러보세요.</p>
+                <p class="ribbon ribbon-pink"><span></span>WELCOME TO EGG CITY!</p>
             </div>
 
-            <!-- Map image + pins (links) + popups (:target) -->
+            <!-- Map image + pins (links to the popups). Pin tip sits on each shop's roof -->
             <div class="map-box">
-                <img class="map-img" src="img/img_map.png" alt="에그시티 지도">
+                <img class="map-img" src="img/img_map.jpg" alt="에그시티 지도">
 
-                <a href="#pop1" class="pin pin1"><img src="img/icon_pin.png" alt=""><span>Sunny Side Café</span></a>
-                <a href="#pop2" class="pin pin2"><img src="img/icon_pin.png" alt=""><span>Hard Boiled Diner</span></a>
-                <a href="#pop3" class="pin pin3"><img src="img/icon_pin.png" alt=""><span>The Little Nest</span></a>
-                <a href="#pop4" class="pin pin4"><img src="img/icon_pin.png" alt=""><span>Over Easy Kitchen</span></a>
+                <a href="#pop1" class="pin pin1"><img class="pin-mark" src="img/icon_pin.png" alt=""><span class="pin-name">Sunny Side Café</span></a>
+                <a href="#pop2" class="pin pin2"><img class="pin-mark" src="img/icon_pin.png" alt=""><span class="pin-name">Yolk Diner</span></a>
+                <a href="#pop3" class="pin pin3 pin-left"><span class="pin-name">Egghouse</span><img class="pin-mark" src="img/icon_pin.png" alt=""></a>
+                <a href="#pop4" class="pin pin4"><img class="pin-mark" src="img/icon_pin.png" alt=""><span class="pin-name">Golden Pan</span></a>
 
-                <div id="pop1" class="map-pop">
-                    <a href="#map" class="pop-close">&times;</a>
+            </div>
+
+            <!-- Popups (:target): fixed in the middle of the screen like the CLUB founder popup -->
+            <div id="pop1" class="map-pop">
+                <div class="pop-box">
+                    <a href="#map" class="close-btn">&times;</a>
+                    <img class="pop-img" src="img/spot_1.jpg" alt="Sunny Side Café 외관">
                     <h3>Sunny Side Café</h3>
                     <p>EGG CITY 노른자구 · 08:00–15:00</p>
                     <p>대표 메뉴 : 에그 베네딕트</p>
                     <p class="pop-tip">회원 꿀팁 : 창가 자리는 오전 10시 전에 가야 앉을 수 있어요!</p>
                 </div>
-                <div id="pop2" class="map-pop">
-                    <a href="#map" class="pop-close">&times;</a>
-                    <h3>Hard Boiled Diner</h3>
-                    <p>EGG CITY 흰자동 · 07:00–22:00</p>
+            </div>
+            <div id="pop2" class="map-pop">
+                <div class="pop-box">
+                    <a href="#map" class="close-btn">&times;</a>
+                    <img class="pop-img" src="img/spot_2.jpg" alt="Yolk Diner 외관">
+                    <h3>Yolk Diner</h3>
+                    <p>EGG CITY 흰자동 · 11:00–24:00</p>
                     <p>대표 메뉴 : 스크램블 플래터</p>
-                    <p class="pop-tip">회원 꿀팁 : 주크박스 노래 한 곡은 무료로 틀 수 있어요!</p>
+                    <p class="pop-tip">회원 꿀팁 : 밤에 네온사인이 켜지면 사진이 제일 예쁘게 나와요!</p>
                 </div>
-                <div id="pop3" class="map-pop">
-                    <a href="#map" class="pop-close">&times;</a>
-                    <h3>The Little Nest</h3>
+            </div>
+            <div id="pop3" class="map-pop">
+                <div class="pop-box">
+                    <a href="#map" class="close-btn">&times;</a>
+                    <img class="pop-img" src="img/spot_3.jpg" alt="Egghouse 외관">
+                    <h3>Egghouse</h3>
                     <p>EGG CITY 껍질로 · 10:00–18:00</p>
                     <p>대표 메뉴 : 치즈 오믈렛</p>
                     <p class="pop-tip">회원 꿀팁 : 오믈렛은 하루 30개 한정이에요!</p>
                 </div>
-                <div id="pop4" class="map-pop">
-                    <a href="#map" class="pop-close">&times;</a>
-                    <h3>Over Easy Kitchen</h3>
-                    <p>EGG CITY 반숙동 · 11:00–21:00</p>
+            </div>
+            <div id="pop4" class="map-pop">
+                <div class="pop-box">
+                    <a href="#map" class="close-btn">&times;</a>
+                    <img class="pop-img" src="img/spot_4.jpg" alt="Golden Pan 외관">
+                    <h3>Golden Pan</h3>
+                    <p>EGG CITY 반숙동 · 09:00–21:00</p>
                     <p>대표 메뉴 : 에그 팬케이크</p>
                     <p class="pop-tip">회원 꿀팁 : 금요일엔 계란 토핑이 무료예요!</p>
                 </div>
             </div>
         </section>
 
-        <!-- ===== LOCAL SPOTS ===== -->
+        <!-- ===== 02 LOCAL SPOTS ===== -->
         <section class="section spots">
             <div class="sec-top">
-                <h2 class="sec-title-img"><img src="img/title_spots.png" alt="LOCAL SPOTS"></h2>
-                <p class="sec-line">에그시티의 대표 계란 맛집들을<br>소개합니다!</p>
-                <img class="peek-group" src="img/cha_peek_group.png" alt="">
+                <h2 class="pill"><span class="pill-num">02</span>LOCAL SPOTS</h2>
+                <p class="sec-desc">에그시티 대표 맛집을 소개합니다!</p>
+                <p class="ribbon ribbon-yellow"><span></span>MEMBERS' FAVORITES!</p>
+            </div>
+            <!-- Small characters on a yellow cloud, sitting on top of the cards -->
+            <div class="spots-wrap">
+            <div class="spots-deco">
+                <img class="spots-cloud" src="img/bg_about_cloud.png" alt="">
+                <ul class="spots-chars">
+                    <li><img src="img/cha_about1.png" alt="셰프 계란"></li>
+                    <li><img src="img/cha_about2.png" alt="깨진 계란"></li>
+                    <li><img src="img/cha_about3.png" alt="파란 모자 스크램블"></li>
+                </ul>
             </div>
             <ul class="spot-list">
                 <li class="spot-card">
@@ -139,19 +167,19 @@
                 </li>
                 <li class="spot-card">
                     <span class="spot-num">02</span>
-                    <img class="spot-img" src="img/spot_2.jpg" alt="Hard Boiled Diner 외관">
+                    <img class="spot-img" src="img/spot_2.jpg" alt="Yolk Diner 외관">
                     <div class="spot-text">
-                        <h3>Hard Boiled Diner</h3>
+                        <h3>Yolk Diner</h3>
                         <p class="rating"><span class="star">★</span>4.6</p>
-                        <p class="spot-desc">레트로 무드의 아메리칸 다이너.<br>계란을 활용한 클래식 메뉴가 가득해요!</p>
-                        <ul class="spot-tags"><li>#아메리칸</li><li>#스크램블</li></ul>
+                        <p class="spot-desc">네온사인이 반짝이는 레트로 다이너.<br>늦은 밤에도 든든한 계란 요리를 먹을 수 있어요!</p>
+                        <ul class="spot-tags"><li>#다이너</li><li>#스크램블</li></ul>
                     </div>
                 </li>
                 <li class="spot-card">
                     <span class="spot-num">03</span>
-                    <img class="spot-img" src="img/spot_3.jpg" alt="The Little Nest 외관">
+                    <img class="spot-img" src="img/spot_3.jpg" alt="Egghouse 외관">
                     <div class="spot-text">
-                        <h3>The Little Nest</h3>
+                        <h3>Egghouse</h3>
                         <p class="rating"><span class="star">★</span>4.7</p>
                         <p class="spot-desc">아늑한 분위기의 홈메이드 스타일 카페.<br>정성 가득한 계란 메뉴를 맛볼 수 있어요!</p>
                         <ul class="spot-tags"><li>#홈메이드</li><li>#오믈렛</li></ul>
@@ -159,27 +187,33 @@
                 </li>
                 <li class="spot-card">
                     <span class="spot-num">04</span>
-                    <img class="spot-img" src="img/spot_4.jpg" alt="Over Easy Kitchen 외관">
+                    <img class="spot-img" src="img/spot_4.jpg" alt="Golden Pan 외관">
                     <div class="spot-text">
-                        <h3>Over Easy Kitchen</h3>
+                        <h3>Golden Pan</h3>
                         <p class="rating"><span class="star">★</span>4.5</p>
-                        <p class="spot-desc">계란 요리를 다양하게 즐길 수 있는<br>캐주얼 레스토랑.</p>
-                        <ul class="spot-tags"><li>#계란요리</li><li>#팬케이크</li></ul>
+                        <p class="spot-desc">노란 타일이 귀여운 캐주얼 키친.<br>폭신한 계란 팬케이크가 대표 메뉴예요!</p>
+                        <ul class="spot-tags"><li>#팬케이크</li><li>#캐주얼</li></ul>
                     </div>
                 </li>
             </ul>
+            </div>
         </section>
 
-        <!-- ===== SPOT REVIEWS ===== -->
+        <!-- ===== 03 SPOT REVIEWS ===== -->
         <!-- Each card = hidden checkbox + label. Checked → long text shows, heart turns red -->
         <section class="section reviews">
             <div class="sec-top">
-                <h2 class="sec-title-img"><img src="img/title_reviews.png" alt="SPOT REVIEWS"></h2>
-                <p class="sec-line">직접 다녀온 멤버들의<br>생생한 후기를 확인해보세요! (카드를 누르면 펼쳐져요)</p>
-                <img class="deco-pan" src="img/deco_pan.png" alt="">
+                <h2 class="pill"><span class="pill-num">03</span>SPOT REVIEWS</h2>
+                <p class="sec-desc">멤버들의 생생한 후기! 카드를 누르면 펼쳐져요.</p>
+                <p class="ribbon ribbon-blue"><span></span>REAL TASTE, REAL TALK!</p>
             </div>
             <div class="review-wrap">
-                <img class="review-cha" src="img/cha_review.png" alt="셰프 계란 캐릭터">
+                <!-- Small yellow cloud + wiggling frying pan on top of the cards -->
+                <div class="review-deco">
+                    <img class="review-cloud" src="img/bg_about_cloud.png" alt="">
+                    <img class="review-pan" src="img/icon_nav2.png" alt="">
+                </div>
+                <img class="review-cha" src="img/cha_review.png" alt="엎드린 셰프 계란">
                 <ul class="review-list">
                     <li class="review-card">
                         <input type="checkbox" id="review1" class="review-toggle">
@@ -201,8 +235,8 @@
                                 <span class="review-name">yolkie<span class="review-star">★★★★☆</span></span>
                             </span>
                             <span class="review-text">스크램블 진짜 부드럽고 간도 딱이에요. 또 갈 거예요!</span>
-                            <span class="review-more">레트로한 인테리어라 사진 찍기도 좋아요. 다음엔 팬케이크도 꼭 먹어볼래요.</span>
-                            <span class="review-bottom">Hard Boiled Diner<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
+                            <span class="review-more">네온사인 아래에서 먹으니까 미국 영화 속에 들어온 기분이에요. 사진 찍기도 좋아요. 다음엔 밀크셰이크도 꼭 먹어볼래요.</span>
+                            <span class="review-bottom">Yolk Diner<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
                         </label>
                     </li>
                     <li class="review-card">
@@ -213,8 +247,8 @@
                                 <span class="review-name">sunnyegg<span class="review-star">★★★★★</span></span>
                             </span>
                             <span class="review-text">오믈렛이 폭신폭신! 계란 요리 좋아하면 무조건 추천해요.</span>
-                            <span class="review-more">치즈가 쭉 늘어나는 오믈렛이라 아이들도 좋아할 것 같아요. 한정 수량이라 일찍 가는 걸 추천!</span>
-                            <span class="review-bottom">The Little Nest<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
+                            <span class="review-more">치즈가 쭉 늘어나는 오믈렛이라 아이들도 좋아할 것 같아요. 하루 30개 한정이라 일찍 가는 걸 추천!</span>
+                            <span class="review-bottom">Egghouse<span class="heart heart-off">♡</span><span class="heart heart-on">♥</span></span>
                         </label>
                     </li>
                 </ul>
