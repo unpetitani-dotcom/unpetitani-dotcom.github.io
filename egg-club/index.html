@@ -100,7 +100,7 @@
                         </ul>
                     </div>
                 </div>
-                <!-- Yellow cloud + 4 characters (each one bounces on hover) -->
+                <!-- Yellow cloud + 4 characters (each one moves on its own, all different) -->
                 <div class="about-pic">
                     <img class="about-cloud" src="img/bg_about_cloud.png" alt="">
                     <ul class="about-chars">
@@ -163,37 +163,58 @@
                 <h2 class="pill"><span class="pill-num">03</span>CLUB RULES</h2>
                 <p class="ribbon ribbon-pink"><span></span>OUR RULES ARE VERY SIMPLE!</p>
             </div>
+            <!-- Flip cards: front (icon + English) / back (Korean). Hover plays the flip animation -->
             <ul class="rule-list">
                 <li class="rule-card">
-                    <span class="rule-tag">RULE 01</span>
-                    <img src="img/icon_rule1.png" alt="">
-                    <h3>NEVER SKIP<br>AN EGG DAY.</h3>
-                    <p>하루에 한 번은<br>계란을 생각할 것!</p>
+                    <div class="rule-front">
+                        <span class="rule-tag">RULE 01</span>
+                        <img src="img/icon_rule1.png" alt="">
+                        <h3>NEVER SKIP<br>AN EGG DAY.</h3>
+                    </div>
+                    <div class="rule-back">
+                        <span class="rule-tag">RULE 01</span>
+                        <p>하루에 한 번은<br>계란을 생각할 것!</p>
+                    </div>
                 </li>
                 <li class="rule-card">
-                    <span class="rule-tag">RULE 02</span>
-                    <img src="img/icon_rule2.png" alt="">
-                    <h3>RESPECT<br>EVERY EGG.</h3>
-                    <p>모든 계란 요리에는<br>각자의 매력이 있다!</p>
+                    <div class="rule-front">
+                        <span class="rule-tag">RULE 02</span>
+                        <img src="img/icon_rule2.png" alt="">
+                        <h3>RESPECT<br>EVERY EGG.</h3>
+                    </div>
+                    <div class="rule-back">
+                        <span class="rule-tag">RULE 02</span>
+                        <p>모든 계란 요리에는<br>각자의 매력이 있다!</p>
+                    </div>
                 </li>
                 <li class="rule-card">
-                    <span class="rule-tag">RULE 03</span>
-                    <img src="img/icon_rule3.png" alt="">
-                    <h3>NO EGG<br>LEFT BEHIND.</h3>
-                    <p>계란을 함부로<br>남기지 말 것!</p>
+                    <div class="rule-front">
+                        <span class="rule-tag">RULE 03</span>
+                        <img src="img/icon_rule3.png" alt="">
+                        <h3>NO EGG<br>LEFT BEHIND.</h3>
+                    </div>
+                    <div class="rule-back">
+                        <span class="rule-tag">RULE 03</span>
+                        <p>계란을 함부로<br>남기지 말 것!</p>
+                    </div>
                 </li>
                 <li class="rule-card">
-                    <span class="rule-tag">RULE 04</span>
-                    <img src="img/icon_rule4.png" alt="">
-                    <h3>STAY<br>SUNNY.</h3>
-                    <p>언제나 노른자처럼<br>밝은 마음을 유지할 것!</p>
+                    <div class="rule-front">
+                        <span class="rule-tag">RULE 04</span>
+                        <img src="img/icon_rule4.png" alt="">
+                        <h3>STAY<br>SUNNY.</h3>
+                    </div>
+                    <div class="rule-back">
+                        <span class="rule-tag">RULE 04</span>
+                        <p>언제나 노른자처럼<br>밝은 마음을 유지할 것!</p>
+                    </div>
                 </li>
             </ul>
         </section>
 
-        <!-- ===== 04 MEMBERSHIP (full-width yellow band) ===== -->
-        <section class="membership">
-            <div class="member-inner">
+        <!-- ===== 04 MEMBERSHIP (yellow card, same shape as ABOUT & HISTORY) ===== -->
+        <section class="section membership">
+            <div class="card member-inner">
                 <div class="member-text">
                     <h2 class="pill"><span class="pill-num">04</span>MEMBERSHIP</h2>
                     <h3>YOU'RE ALREADY<br>ONE OF US!</h3>
