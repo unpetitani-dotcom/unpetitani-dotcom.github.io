@@ -384,8 +384,8 @@ header {
 .side-right {right:9%; height:360px;}
 
 /* EGGEO banner: smaller sign, bushes low behind everything */
-.banner-eggeo .side-left {left:8%; height:290px;}   /* sign balances the big chef on the right */
-.banner-eggeo .side-right {right:7%; bottom:-10px; height:380px;}   /* bigger chef; shoes hide behind the checker counter like the other banners */
+.banner-eggeo .side-left {left:8%; height:285px;}   /* sign balances the big chef on the right */
+.banner-eggeo .side-right {right:7%; bottom:-10px; height:460px;}   /* bigger chef; shoes hide behind the checker counter like the other banners */
 .banner-bush {
     position:absolute;
     bottom:34px;            /* bottom edge tucks behind the checker counter */
